@@ -1,0 +1,8 @@
+secrets.local.json
+refresh_token.txt
+.venv/
+__pycache__/
+*.pyc
+package/
+*.zip
+.DS_Store/
