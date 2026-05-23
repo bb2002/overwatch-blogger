@@ -5,4 +5,5 @@ __pycache__/
 *.pyc
 package/
 *.zip
-.DS_Store/
+*.png
+.DS_Store
